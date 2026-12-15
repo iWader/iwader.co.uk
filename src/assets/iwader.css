@@ -1177,46 +1177,6 @@ a:hover {
     height: auto;
 }
 
-.music-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 32px;
-}
-
-.ranked-list {
-    margin: 8px 0 0;
-    padding: 0;
-    list-style: none;
-    counter-reset: rank;
-}
-
-.ranked-list li {
-    counter-increment: rank;
-    display: flex;
-    gap: 14px;
-    padding: 10px 0;
-    border-top: 1px solid var(--border);
-    font-size: 16px;
-    line-height: 1.45;
-}
-
-.ranked-list li::before {
-    content: counter(rank);
-    flex: 0 0 18px;
-    color: var(--text-muted);
-    font-variant-numeric: tabular-nums;
-}
-
-.ranked-list a {
-    color: var(--text);
-    text-decoration: none;
-}
-
-.ranked-list a:hover {
-    color: var(--accent-text);
-    text-decoration: underline;
-}
-
 .chip-list {
     margin: 0;
     padding: 0;

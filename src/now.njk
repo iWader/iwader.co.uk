@@ -2,7 +2,7 @@
 title: Now
 layout: base
 permalink: /now/
-excerpt: "What I'm doing at the moment: work, running, what I'm listening to, and the tech I use."
+excerpt: "What I'm doing at the moment: work, running, and the tech I use."
 ---
 
 <div class="container page-pad stack-xl">
@@ -101,37 +101,6 @@ excerpt: "What I'm doing at the moment: work, running, what I'm listening to, an
                 </dl>
             </div>
         </div>
-    </section>
-
-    <section class="stack" aria-labelledby="listening">
-        <div class="section-heading">
-            <h2 id="listening" class="section-title">What I'm listening to</h2>
-            <span class="muted">Top this week on <a href="https://www.last.fm/user/iwader">last.fm</a></span>
-        </div>
-        {% if lastfm.artists.length or lastfm.tracks.length or lastfm.albums.length %}
-        <div class="music-grid">
-            <div>
-                <h3 class="eyebrow">Artists</h3>
-                <ol class="ranked-list">
-                    {% for artist in lastfm.artists %}<li><a href="{{ artist.url }}">{{ artist.name }}</a></li>{% endfor %}
-                </ol>
-            </div>
-            <div>
-                <h3 class="eyebrow">Tracks</h3>
-                <ol class="ranked-list">
-                    {% for track in lastfm.tracks %}<li><a href="{{ track.url }}">{{ track.name }} <span class="muted">· {{ track.artist['#text'] }}</span></a></li>{% endfor %}
-                </ol>
-            </div>
-            <div>
-                <h3 class="eyebrow">Albums</h3>
-                <ol class="ranked-list">
-                    {% for album in lastfm.albums %}<li><a href="{{ album.url }}">{{ album.name }} <span class="muted">· {{ album.artist['#text'] }}</span></a></li>{% endfor %}
-                </ol>
-            </div>
-        </div>
-        {% else %}
-        <p class="muted">Nothing scrobbled yet this week. Check back in a few days.</p>
-        {% endif %}
     </section>
 
     <section class="stack" aria-labelledby="tech">
