@@ -1,5 +1,5 @@
 const syntaxHighlight = require("@11ty/eleventy-plugin-syntaxhighlight")
-const pluginRss = require("@11ty/eleventy-plugin-rss")
+const pluginRss = require("@11ty/eleventy-plugin-rss").default
 const pillars = require("./src/data/pillars.js")
 
 require('dotenv').config()
